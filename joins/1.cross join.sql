@@ -1,0 +1,6 @@
+-- In SQL, a cross join (also known as a Cartesian product) is a type of join that returns the Cartesian product of the two tables being joined.
+ -- In other words, it returns all possible combinations of rows from the two tables.
+-- Cross joins are not commonly used in practice, but they can be useful in certain scenarios, 
+--  * such as generating test data or exploring all possible combinations of items in a product catalogue.
+-- However, it's important to be cautious when using cross joins with large tables, as they can generate a very large result set, 
+-- * which can be resource-intensive and slow to process.
