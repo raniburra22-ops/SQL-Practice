@@ -1,1 +1,9 @@
+--> UNION: The UNION operator is used to combine the results of two or more SELECT statements into a single result set. The UNION operator 
+removes duplicate rows between the various SELECT statements.
 
+--> UNION ALL: The UNION ALL operator is similar to the UNION operator, but it does not remove duplicate rows from the result set.
+
+--> INTERSECT: The INTERSECT operator returns only the rows that appear in bothresult sets of two SELECT statements.
+
+--> EXCEPT: The EXCEPT or MINUS operator returns only the distinct rows that appear in the first result set but not in the second result 
+set of two SELECT statements
